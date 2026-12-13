@@ -1,43 +1,60 @@
-# Hi, I’m Fathima Imam 👋
+# Hi, I'm Fathima Imam 👋
 
-HND Computer Science with AI student at NIBM Kandy Innovation Centre, building machine learning, data analysis, computer vision, and IoT projects. I am seeking an internship where I can apply Python, machine learning, and problem-solving skills to real-world products and business problems.
+HND Computer Science with Artificial Intelligence student at NIBM Kandy Innovation Centre, with hands-on experience developing projects in Machine Learning, Data Analytics, Computer Vision, Generative AI, and IoT.
 
-## About me
+I enjoy transforming ideas into practical solutions through programming, data-driven analysis, intelligent applications, and technology-based problem-solving. I am currently seeking an internship opportunity where I can apply my technical knowledge, analytical thinking, and development skills to real-world challenges.
 
-I enjoy turning ideas into working prototypes—whether that is analysing data, building an AI-powered application, creating a computer-vision pipeline, or developing an IoT device. My main interests are machine learning, data analysis, automation, computer vision, and practical software development.
+## About Me
 
-## Technical skills
+- 🎓 HND Computer Science with AI Student at NIBM.
+- 🤖 Interested in Artificial Intelligence, Machine Learning, and Computer Vision.
+- 📊 Experienced in Exploratory Data Analysis, Statistical Analysis, and Machine Learning.
+- 💻 Enjoy developing Python applications, web-based systems, and IoT prototypes.
+- 🚀 Continuously exploring new technologies and building practical projects.
 
-- **Languages:** Python, Java, JavaScript
-- **Data and machine learning:** Pandas, NumPy, Scikit-learn, K-Means, Linear Regression, PCA
-- **Data visualisation:** Matplotlib, Seaborn
-- **Computer vision and AI:** OpenCV, MediaPipe, Streamlit, retrieval-augmented generation
-- **Web development:** Node.js, Express, SQLite, HTML, CSS, JavaScript
-- **Hardware and IoT:** ESP32, sensors, robotics, IoT prototyping
-- **Tools:** Git, GitHub, VS Code, Jupyter Notebook
+## Technical Skills
 
-## Featured projects
+- **Programming Languages:** Python, Java, JavaScript, R
+- **Machine Learning & Data Science:** Pandas, NumPy, Scikit-learn, K-Means Clustering, Linear Regression, PCA
+- **Data Analytics & Statistics:** Exploratory Data Analysis (EDA), Statistical Hypothesis Testing, Chi-Square Tests, t-Tests, ANOVA
+- **Data Visualisation:** Matplotlib, Seaborn, ggplot2
+- **Computer Vision & AI:** OpenCV, MediaPipe, Digital Image Processing, Generative AI, Retrieval-Augmented Generation (RAG), Streamlit
+- **Web Development:** Node.js, Express.js, SQLite, HTML, CSS
+- **Databases & Cloud:** SQLite, MySQL, Firebase Realtime Database
+- **Hardware & IoT:** ESP32, Arduino IDE, Sensor Integration, Robotics
+- **Tools:** Git, GitHub, VS Code, Jupyter Notebook, RStudio
 
-| Project | What it does | Technologies |
+## Featured Projects
+
+| Project | Description | Technologies |
 |---|---|---|
-| [Golden Retail – Customer Segmentation](https://github.com/imaamfathima8-bit/Golden-retail-customer-segmentation) | Customer segmentation project using K-Means clustering to identify customer groups and support targeted marketing decisions. | Python, Scikit-learn, Pandas |
-| [Tracking the Rupee](https://github.com/imaamfathima8-bit/Tracking-the-Rupee) | Exploratory analysis and machine-learning modelling of Sri Lankan rupee exchange-rate data from 2007 to 2026. | Python, Pandas, Matplotlib |
-| [Palm Reading App](https://github.com/imaamfathima8-bit/palm-reading-app) | Computer-vision application that processes palm images through a multi-stage OpenCV and MediaPipe pipeline and answers user questions through a grounded RAG chatbot. | Python, OpenCV, MediaPipe, Streamlit |
-| [IruBasha Learning Platform](https://github.com/imaamfathima8-bit/irubasha-bilingual-learning-platform) | Sinhala–Tamil vocabulary-learning platform with quizzes, translation features, and audio practice. | JavaScript, Node.js, Express, SQLite, Prolog |
-| [Hospital Health Monitoring Robot](https://github.com/imaamfathima8-bit/hospital-health-monitoring-robot) | ESP32-based IoT robot prototype designed to support patient vital-sign monitoring in hospital wards. | ESP32, IoT, sensors, robotics |
+| [PalmSense – AI-Powered Palm Reading](https://github.com/imaamfathima8-bit/palm-reading-app) | AI-powered palm analysis application combining computer vision, biometric authentication, and Generative AI to generate personalised palm-reading reports. | Python, OpenCV, Scikit-learn, Streamlit, RAG, Gemini API |
+| [Golden Retail – Customer Segmentation](https://github.com/imaamfathima8-bit/Golden-retail-customer-segmentation) | Analysed 8,950 customers using K-Means clustering to identify customer segments and support targeted marketing decisions. | Python, Pandas, Scikit-learn |
+| [Tracking the Rupee](https://github.com/imaamfathima8-bit/Tracking-the-Rupee) | Analysed Sri Lankan rupee exchange-rate data from 2007–2026 using Linear Regression and K-Means clustering. | Python, Pandas, Scikit-learn, Matplotlib |
+| [Customer Churn Analysis](https://github.com/imaamfathima8-bit/customer-churn-analysis) | Conducted exploratory data analysis and statistical hypothesis testing on 7,043 telecommunications customer records to investigate churn patterns and customer behaviour. | R, dplyr, ggplot2, EDA, Statistical Testing |
+| [IruBasha – Bilingual Learning Platform](https://github.com/imaamfathima8-bit/irubasha-bilingual-learning-platform) | Developed a Sinhala–Tamil vocabulary-learning platform featuring quizzes, translation functionality, and audio practice. | JavaScript, Node.js, Express, SQLite, Prolog |
+| [Hospital Health Monitoring Robot](https://github.com/imaamfathima8-bit/hospital-health-monitoring-robot) | Developed an ESP32-based IoT hospital robot prototype integrating patient monitoring sensors, navigation, cloud connectivity, and mobile application functionality. | ESP32, Arduino IDE, Firebase, IoT, Sensors |
 
-## What I am looking for
+## What I'm Looking For
 
-I am looking for an internship or junior role where I can contribute to:
+I am actively seeking internship opportunities in:
 
-- Data analysis and machine-learning projects
-- Python automation and backend development
-- Computer-vision or AI-powered applications
-- IoT, embedded systems, and robotics projects
-- Marketing technology, dashboards, and data-driven tools
+- Artificial Intelligence and Machine Learning
+- Data Science and Data Analytics
+- Computer Vision and Generative AI
+- Python Development
+- Software Development
+- IoT and Embedded Systems
 
-## Get in touch
+## Connect With Me
 
-📧 [imaamfathima8@gmail.com](mailto:imaamfathima8@gmail.com)  
-💼 [LinkedIn](https://www.linkedin.com/in/fathima-imam-84693b3a7)  
-📍 Kandy, Sri Lanka
+- 📧 Email: [imaamfathima8@gmail.com](mailto:imaamfathima8@gmail.com)
+- 💼 LinkedIn: [Fathima Imam](https://www.linkedin.com/in/fathima-imam-84693b3a7)
+- 🐙 GitHub: [imaamfathima8-bit](https://github.com/imaamfathima8-bit)
+- 📍 Kandy, Sri Lanka
+
+---
+
+*Always learning, building, and exploring new technologies.* 🚀
+
+
